@@ -18,7 +18,7 @@ env:
   AWS_ACCOUNT_ID: 277778298664
   AWS_ROLE_NAME: github-actions-lab-role
   IMAGE_TAG: ${{ github.sha }}
-  VITE_API_URL: 'localhost:8080'
+  VITE_API_URL: 'http://ecs-backend-alb-500152671.ap-southeast-1.elb.amazonaws.com'
 
 jobs:
   docker-ci:
